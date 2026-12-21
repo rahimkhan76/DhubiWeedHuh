@@ -14,45 +14,6 @@ export interface Product {
 
 const products: Product[] = [
   {
-    id: 'thc-tablets',
-    name: 'HTC tablets',
-    displayName: 'HTC Tablets',
-    location: '',
-    category: 'Medical',
-    price: '$150 - $250',
-    image: 'https://readdy.ai/api/search-image?query=Premium%20pharmaceutical%20THC%20tablets%20pills%20in%20blister%20pack%20on%20clean%20pure%20white%20background%2C%20professional%20studio%20product%20photography%20with%20soft%20diffused%20lighting%2C%20elegant%20minimal%20presentation%2C%20white%20seamless%20backdrop%2C%20high-end%20medical%20product%20aesthetic%2C%20sharp%20focus%20crystal%20clear%20details%2C%20commercial%20product%20shot%2C%20clean%20bright%20studio%20setting%2C%20pharmaceutical%20grade%20packaging&width=600&height=600&seq=dxb-white-thc-tablets-v2&orientation=squarish',
-    description: 'Premium pharmaceutical-grade HTC tablets offering precise and consistent dosing. Each tablet is carefully formulated to provide a reliable experience with predictable effects. Ideal for those seeking a discreet and convenient consumption method without the need for smoking or vaporizing.',
-    effects: 'Gradual onset with long-lasting effects. Provides deep relaxation, mild euphoria, and relief from discomfort. Effects typically begin within 30-60 minutes and can last 4-6 hours depending on dosage and individual tolerance.',
-    usage: 'Take 1 tablet orally with water. Start with a low dose to assess tolerance. Do not exceed recommended dosage. Store in a cool, dry place away from direct sunlight. Keep out of reach of children.',
-    quality: 'Pharmaceutical-grade manufacturing with strict quality control. Each batch is tested for potency and purity. Consistent dosage in every tablet ensures a reliable experience every time.',
-  },
-  {
-    id: 'coocoo',
-    name: 'coocoo orcoco ',
-    displayName: 'Coocoo / Coco',
-    location: '',
-    category: 'coocoo',
-    price: '$200 - $400',
-    image: 'https://readdy.ai/api/search-image?query=Premium%20white%20crystalline%20powder%20substance%20in%20clear%20glass%20vial%20on%20clean%20pure%20white%20background%2C%20professional%20studio%20product%20photography%20with%20soft%20diffused%20lighting%2C%20elegant%20minimal%20presentation%2C%20white%20seamless%20backdrop%2C%20high-end%20luxury%20product%20aesthetic%2C%20sharp%20focus%20crystal%20clear%20details%2C%20commercial%20product%20shot%2C%20clean%20bright%20studio%20setting%2C%20reflective%20glass%20container&width=600&height=600&seq=dxb-white-coocoo-v2&orientation=squarish',
-    description: 'The highest purity product available, sourced from premium suppliers and verified for exceptional quality. This product delivers a clean, potent experience that discerning customers have come to expect. Each batch undergoes rigorous testing to ensure consistency and purity.',
-    effects: 'Intense euphoric onset with heightened energy and alertness. Produces a powerful sense of confidence and well-being. Effects are fast-acting and can last 30-60 minutes depending on dosage and individual tolerance.',
-    usage: 'Handle with care. Start with minimal amounts to assess potency. Store in a cool, dry place in an airtight container. For responsible use only. Not for novice users.',
-    quality: 'Triple-tested for purity and quality. Sourced from premium international suppliers. Every batch is verified for consistency before being made available to customers.',
-  },
-  {
-    id: 'hash',
-    name: '|-|@$Hi$H',
-    displayName: 'Hash',
-    location: '',
-    category: 'Hash',
-    price: '$160 - $590',
-    image: 'https://readdy.ai/api/search-image?query=Premium%20dark%20cannabis%20hash%20resin%20block%20on%20clean%20pure%20white%20background%2C%20professional%20studio%20product%20photography%20with%20soft%20diffused%20lighting%2C%20elegant%20minimal%20presentation%2C%20white%20seamless%20backdrop%2C%20high-end%20cannabis%20product%20aesthetic%2C%20sharp%20focus%20showing%20rich%20texture%20and%20trichomes%2C%20commercial%20product%20shot%2C%20clean%20bright%20studio%20setting%2C%20natural%20organic%20material&width=600&height=600&seq=dxb-white-hash-v2&orientation=squarish',
-    description: 'Premium quality cannabis hash made from carefully selected strains using traditional and modern extraction methods. This rich, aromatic resin delivers a potent and flavorful experience. Available in multiple grades to suit different preferences and budgets.',
-    effects: 'Deep body relaxation combined with a pleasant mental calm. Rich, full-bodied experience that soothes muscles and eases the mind. Effects are immediate when smoked and can last 2-3 hours. Known for its smooth, mellow high.',
-    usage: 'Can be crumbled and smoked in a pipe, mixed with flower, or vaporized. Start with a small amount as potency can vary. Store in a cool, dark place in an airtight container to preserve freshness and aroma.',
-    quality: 'Premium grade resin extracted from top-quality cannabis plants. Carefully aged and cured for optimal flavor and potency. Each batch is hand-inspected for texture, aroma, and consistency.',
-  },
-  {
     id: 'mahuu-meds-2g',
     name: '/\\/\\AHUU Meds 2g',
     displayName: 'MAHUU Meds 2g',
@@ -77,19 +38,6 @@ const products: Product[] = [
     effects: 'Uplifting, energizing, and creative cerebral high. Promotes focus, creativity, and sociability. Ideal for daytime use when you need to stay active and productive. Provides a clear-headed experience without heavy body sedation.',
     usage: 'Can be smoked in a pipe, rolled into a joint, or vaporized. Start with a small amount to assess potency. Store in an airtight container in a cool, dark place to maintain freshness and potency.',
     quality: 'Hand-trimmed, slow-cured premium buds. Cultivated under optimal conditions with careful attention to nutrient profiles and harvest timing. Each batch is inspected for appearance, aroma, and moisture content.',
-  },
-  {
-    id: 'tramadol-200mg',
-    name: 'TR@M@DOOLL 200 mg',
-    displayName: 'Tramadol 200mg',
-    location: '',
-    category: 'Pharma',
-    price: '$100 - $180',
-    image: 'https://readdy.ai/api/search-image?query=Premium%20pharmaceutical%20pain%20relief%20tablets%20in%20blister%20pack%20on%20clean%20pure%20white%20background%2C%20professional%20studio%20product%20photography%20with%20soft%20diffused%20lighting%2C%20elegant%20minimal%20presentation%2C%20white%20seamless%20backdrop%2C%20high-end%20medical%20product%20aesthetic%2C%20sharp%20focus%20crystal%20clear%20details%2C%20commercial%20product%20shot%2C%20clean%20bright%20studio%20setting%2C%20pharmaceutical%20packaging%20with%20pills&width=600&height=600&seq=dxb-white-tramadol-v2&orientation=squarish',
-    description: 'Pharmaceutical-grade pain relief medication providing effective relief for moderate to severe discomfort. These 200mg tablets are manufactured to the highest standards, ensuring consistent potency and reliable results with every dose.',
-    effects: 'Provides effective relief from moderate to severe pain. Onset typically within 30-60 minutes with effects lasting 4-6 hours. Produces a sense of calm and well-being while targeting discomfort at its source.',
-    usage: 'Take as directed. Swallow whole with water. Do not crush or chew. Do not exceed the recommended dosage. Consult a healthcare professional before use. Store at room temperature away from moisture.',
-    quality: 'Pharmaceutical-grade manufacturing in certified facilities. Each tablet contains precisely 200mg of active ingredient. Stringent quality control ensures batch-to-batch consistency and purity.',
   },
   {
     id: 'hybrid',
@@ -183,58 +131,6 @@ const products: Product[] = [
     quality: 'Authentic hand-rubbed charas produced using traditional methods. Each batch is evaluated for aroma, texture, and potency. The labor-intensive production process ensures a premium product that stands apart from machine-made alternatives.',
   },
   {
-    id: 'thc-pills',
-    name: '|-|$TC pilis',
-    displayName: 'THC Pills',
-    location: '',
-    category: 'Medical',
-    price: '$150 - $250',
-    image: 'https://readdy.ai/api/search-image?query=Premium%20pharmaceutical%20THC%20capsules%20pills%20in%20bottle%20on%20clean%20pure%20white%20background%2C%20professional%20studio%20product%20photography%20with%20soft%20diffused%20lighting%2C%20elegant%20minimal%20presentation%2C%20white%20seamless%20backdrop%2C%20high-end%20medical%20product%20aesthetic%2C%20sharp%20focus%20crystal%20clear%20details%2C%20commercial%20product%20shot%2C%20clean%20bright%20studio%20setting%2C%20medical%20grade%20supplement%20packaging&width=600&height=600&seq=dxb-white-thc-pills-v2&orientation=squarish',
-    description: 'Premium pharmaceutical-grade THC capsules offering a precise, convenient, and discreet method of consumption. Each capsule contains a measured dose of high-quality THC extract, providing consistent and predictable effects without the need for smoking or vaping.',
-    effects: 'Gradual onset over 45-90 minutes with effects lasting 4-8 hours. Provides sustained relief with a smooth, manageable experience. The encapsulated form ensures precise dosing and eliminates the variability of other consumption methods.',
-    usage: 'Take 1 capsule orally with water. Effects take longer to onset compared to inhalation methods — be patient and avoid taking additional doses too soon. Store in a cool, dry place. Keep out of reach of children.',
-    quality: 'Pharmaceutical-grade production in certified facilities. Each capsule contains a precisely measured dose for consistency. Lab-tested for potency and purity. Manufactured under strict quality control standards.',
-  },
-  {
-    id: 'lyrica-300mg-india',
-    name: 'L@RYCI@ 300 mg india',
-    displayName: 'Lyrica 300mg India',
-    location: '',
-    category: 'Pharma',
-    price: '$80 - $150',
-    image: 'https://readdy.ai/api/search-image?query=Premium%20pharmaceutical%20capsules%20medication%20in%20blister%20pack%20on%20clean%20pure%20white%20background%2C%20professional%20studio%20product%20photography%20with%20soft%20diffused%20lighting%2C%20elegant%20minimal%20presentation%2C%20white%20seamless%20backdrop%2C%20high-end%20medical%20product%20aesthetic%2C%20sharp%20focus%20crystal%20clear%20details%2C%20commercial%20product%20shot%2C%20clean%20bright%20studio%20setting%2C%20pharmaceutical%20grade%20packaging&width=600&height=600&seq=dxb-white-lyrica300-v2&orientation=squarish',
-    description: 'High-quality pharmaceutical-grade medication for neuropathic pain treatment. These 300mg capsules from India offer proven efficacy for managing nerve-related discomfort. Manufactured to international standards with consistent potency in every dose.',
-    effects: 'Provides effective relief from neuropathic pain. Onset typically within 1-2 hours with effects lasting 6-8 hours. Helps manage chronic nerve pain conditions and improves overall comfort and quality of life.',
-    usage: 'Take as directed by a healthcare professional. Swallow capsule whole with water. Do not crush or open the capsule. Consistent daily use may be required for optimal results. Store at room temperature.',
-    quality: 'Manufactured in GMP-certified facilities in India. Each capsule contains precisely 300mg of active ingredient. Rigorous quality testing ensures batch-to-batch consistency and purity.',
-  },
-  {
-    id: 'lyrica-150mg-pfizer',
-    name: 'L@RYCI@ 150 mg Pifzer',
-    displayName: 'Lyrica 150mg Pfizer',
-    location: '',
-    category: 'Pharma',
-    price: '$60 - $120',
-    image: 'https://readdy.ai/api/search-image?query=Premium%20branded%20pharmaceutical%20capsules%20pills%20Pfizer%20on%20clean%20pure%20white%20background%2C%20professional%20studio%20product%20photography%20with%20soft%20diffused%20lighting%2C%20elegant%20minimal%20presentation%2C%20white%20seamless%20backdrop%2C%20high-end%20medical%20product%20aesthetic%2C%20sharp%20focus%20crystal%20clear%20details%2C%20commercial%20product%20shot%2C%20clean%20bright%20studio%20setting%2C%20trusted%20brand%20pharmaceutical%20packaging&width=600&height=600&seq=dxb-white-lyrica150-v2&orientation=squarish',
-    description: 'Original Pfizer formulation providing trusted quality and consistent therapeutic effects. These 150mg capsules are the gold standard for neuropathic pain management, backed by extensive research and clinical testing. The most recognized and trusted brand in its category.',
-    effects: 'Clinically proven effectiveness for neuropathic pain conditions. The original formulation with optimal bioavailability for reliable results. Effects last 6-8 hours with consistent symptom management throughout the day.',
-    usage: 'Follow the prescribed dosage regimen. Take with or without food as directed. Swallow whole with a full glass of water. Do not abruptly discontinue without medical guidance. Store in original packaging.',
-    quality: 'Original Pfizer-manufactured product ensuring the highest quality standards. Produced in FDA-approved facilities with rigorous quality control. The trusted brand name guarantees authenticity and consistent therapeutic effects.',
-  },
-  {
-    id: 'lyrica-450mg-india',
-    name: 'L@RYCI@ 450 mg india',
-    displayName: 'Lyrica 450mg India',
-    location: '',
-    category: 'Pharma',
-    price: '$100 - $180',
-    image: 'https://readdy.ai/api/search-image?query=Premium%20pharmaceutical%20high%20dosage%20capsules%20pills%20on%20clean%20pure%20white%20background%2C%20professional%20studio%20product%20photography%20with%20soft%20diffused%20lighting%2C%20elegant%20minimal%20presentation%2C%20white%20seamless%20backdrop%2C%20high-end%20medical%20product%20aesthetic%2C%20sharp%20focus%20crystal%20clear%20details%2C%20commercial%20product%20shot%2C%20clean%20bright%20studio%20setting%2C%20pharmaceutical%20strength%20medication&width=600&height=600&seq=dxb-white-lyrica450-v2&orientation=squarish',
-    description: 'High-dose 450mg formulation designed for severe neuropathic pain management. These capsules provide maximum strength relief for patients requiring higher dosage levels. Manufactured in India to international pharmaceutical standards.',
-    effects: 'Maximum strength formulation for severe neuropathic conditions. Provides powerful and sustained pain relief throughout the day. The higher dosage is suited for patients who have developed tolerance or require more intensive pain management.',
-    usage: 'For use under medical supervision only. The higher dosage requires careful monitoring. Take exactly as prescribed. Do not combine with other medications without consulting a healthcare professional.',
-    quality: 'High-potency formulation manufactured under strict GMP standards. Each capsule delivers a precise 450mg dose. Batch testing ensures consistent quality and potency. For patients requiring maximum therapeutic support.',
-  },
-  {
     id: 'morocco-2',
     name: '|/\\|EED$ Moraco',
     displayName: 'Morocco Strain',
@@ -246,32 +142,6 @@ const products: Product[] = [
     effects: 'Rich, earthy aroma with a smooth, flavorful smoke. Delivers a balanced experience combining gentle mental stimulation with soothing body relaxation. The effects are long-lasting and satisfying, making it a versatile choice for any time of day.',
     usage: 'Enjoy in its natural form through smoking or vaporizing. The rich resin content makes it excellent for extraction as well. Store in optimal conditions to preserve the distinctive Moroccan terpene profile.',
     quality: 'Premium imported Moroccan flower from select cultivators. Each batch is hand-inspected for bud structure, trichome density, and aroma profile. Consistent quality that has made Moroccan cannabis renowned worldwide.',
-  },
-  {
-    id: 'ice-hash',
-    name: 'L(E H@$H',
-    displayName: 'Ice Crystal',
-    location: '',
-    category: 'Hash',
-    price: '$180 - $350',
-    image: 'https://readdy.ai/api/search-image?query=Premium%20ice%20water%20hash%20light%20golden%20blonde%20crumbly%20cannabis%20concentrate%20on%20clean%20pure%20white%20background%2C%20professional%20studio%20product%20photography%20with%20soft%20diffused%20lighting%2C%20elegant%20minimal%20presentation%2C%20white%20seamless%20backdrop%2C%20high-end%20cannabis%20extract%20aesthetic%2C%20sharp%20focus%20showing%20powdery%20crystalline%20texture%2C%20commercial%20product%20shot%2C%20clean%20bright%20studio%20setting%2C%20artisanal%20solventless%20extract&width=600&height=600&seq=dxb-white-ice-hash-v1&orientation=squarish',
-    description: 'Premium ice water hash extracted using the finest bubble bag technique and ice-cold water to preserve every trichome head. This solventless concentrate delivers an incredibly clean and flavorful experience. The golden-blonde color is a testament to its exceptional purity and quality.',
-    effects: 'Clean, smooth, and incredibly potent. The ice water extraction preserves the full terpene profile, resulting in an aromatic and flavorful experience. Effects are fast-acting with a clear, uplifting head high followed by gentle full-body relaxation.',
-    usage: 'Best vaporized at low temperatures to fully appreciate the delicate terpenes. Can also be crumbled and added to flower for an enhanced experience. Store in a cool, dark place in parchment paper to maintain consistency.',
-    quality: 'Made using only premium fresh-frozen cannabis and ice-cold water extraction. No solvents used at any stage. Each batch is micro-planed and slow-dried for optimal texture and potency retention.',
-  },
-  {
-    id: 'bubble-hash',
-    name: 'Bubble H@$H',
-    displayName: 'Bubble Hash',
-    location: '',
-    category: 'Hash',
-    price: '$140 - $280',
-    image: 'https://readdy.ai/api/search-image?query=Premium%20bubble%20hash%20dark%20brown%20soft%20malleable%20cannabis%20resin%20on%20clean%20pure%20white%20background%2C%20professional%20studio%20product%20photography%20with%20soft%20diffused%20lighting%2C%20elegant%20minimal%20presentation%2C%20white%20seamless%20backdrop%2C%20high-end%20cannabis%20concentrate%20aesthetic%2C%20sharp%20focus%20showing%20glossy%20rich%20texture%2C%20commercial%20product%20shot%2C%20clean%20bright%20studio%20setting%2C%20traditional%20bubble%20bag%20extract&width=600&height=600&seq=dxb-white-bubble-hash-v1&orientation=squarish',
-    description: 'Classic bubble hash made using traditional bubble bag filtration methods. This soft, malleable resin is packed with cannabinoids and terpenes, offering a full-spectrum experience. The rich brown color and pliable texture indicate proper maturation and high oil content.',
-    effects: 'Rich, flavorful smoke with a heavy, relaxing body high. The full-spectrum extraction provides a well-rounded experience that combines mental clarity with deep physical relaxation. Long-lasting effects perfect for evening sessions.',
-    usage: 'Roll into small pieces and smoke in a pipe or mix with flower. The soft texture makes it easy to handle and dose. For best flavor, use low temperatures when smoking. Store wrapped in parchment in a cool place.',
-    quality: 'Produced using multi-stage bubble bag filtration for optimal purity. Only the finest mesh screens are used to isolate the best trichome heads. Each batch is carefully dried and cured for maximum potency and flavor.',
   },
   {
     id: 'dry-sift-hash',
@@ -351,58 +221,6 @@ const products: Product[] = [
     usage: 'Start with half a gummy to assess individual tolerance. Wait at least 2 hours before considering additional doses. The effects from edibles are stronger and longer-lasting than inhalation methods. Store in a cool place away from direct sunlight.',
     quality: 'Made with premium cannabis extract and natural fruit flavors. Each gummy is precisely dosed for consistency. No artificial colors or high-fructose corn syrup. Lab-tested to ensure accurate potency in every piece.',
   },
-  {
-    id: 'xanax-2mg',
-    name: 'X@N@X 2mg',
-    displayName: 'Xanax 2mg',
-    location: '',
-    category: 'Pharma',
-    price: '$70 - $140',
-    image: 'https://readdy.ai/api/search-image?query=Premium%20pharmaceutical%20anti%20anxiety%20medication%20tablets%20in%20blister%20pack%20on%20clean%20pure%20white%20background%2C%20professional%20studio%20product%20photography%20with%20soft%20diffused%20lighting%2C%20elegant%20minimal%20presentation%2C%20white%20seamless%20backdrop%2C%20high-end%20medical%20product%20aesthetic%2C%20sharp%20focus%20crystal%20clear%20details%20showing%20pill%20markings%2C%20commercial%20product%20shot%2C%20clean%20bright%20studio%20setting%2C%20pharmaceutical%20grade%20medication&width=600&height=600&seq=dxb-white-xanax-v1&orientation=squarish',
-    description: 'Pharmaceutical-grade anxiety management medication providing rapid relief from acute anxiety and panic symptoms. These 2mg tablets are manufactured to stringent quality standards, ensuring consistent potency and reliable therapeutic effects.',
-    effects: 'Fast-acting relief from anxiety and panic symptoms. Onset typically within 15-30 minutes with effects lasting 4-6 hours. Promotes a sense of calm and tranquility while reducing excessive worry and tension.',
-    usage: 'Take exactly as prescribed by a healthcare professional. The 2mg tablet can be split for lower doses if needed. Do not combine with alcohol or other central nervous system depressants. Store at room temperature in original packaging.',
-    quality: 'Manufactured in GMP-certified pharmaceutical facilities. Each tablet contains precisely 2mg of active ingredient. Rigorous quality control testing ensures batch-to-batch consistency and purity.',
-  },
-  {
-    id: 'coocoo-rock',
-    name: '(OO(OO Rock',
-    displayName: 'Coco crystal',
-    location: '',
-    category: 'coocoo',
-    price: '$250 - $500',
-    image: 'https://readdy.ai/api/search-image?query=Premium%20crystalline%20rock%20formation%20substance%20in%20clear%20glass%20container%20on%20clean%20pure%20white%20background%2C%20professional%20studio%20product%20photography%20with%20soft%20diffused%20lighting%2C%20elegant%20minimal%20presentation%2C%20white%20seamless%20backdrop%2C%20high-end%20luxury%20product%20aesthetic%2C%20sharp%20focus%20showing%20crystalline%20structure%20and%20clarity%2C%20commercial%20product%20shot%2C%20clean%20bright%20studio%20setting%2C%20premium%20crystal%20product&width=600&height=600&seq=dxb-white-coocoo-rock-v1&orientation=squarish',
-    description: 'The pinnacle of quality — premium crystalline rock formation prized for its exceptional purity and potency. Each piece is carefully selected for clarity, density, and structural integrity. This is the connoisseur\'s choice, delivering an unparalleled experience that sets the standard in its class.',
-    effects: 'Powerful, clean onset with a rush of euphoria and enhanced sensory perception. The crystalline form ensures rapid absorption and intense effects. Produces a profound sense of confidence, energy, and well-being that discerning users seek.',
-    usage: 'Handle with extreme care and respect. The potency of this product demands responsible use. Start with minimal amounts. Store in a cool, dry place in an airtight glass container. Not suitable for inexperienced users.',
-    quality: 'The highest grade available, selected piece by piece for exceptional quality. Each rock is inspected for clarity, density, and structural integrity. Triple-verified for purity. The gold standard in its category.',
-  },
-  {
-    id: 'coocoo-crystal',
-    name: '(OO(OO Crystal',
-    displayName: 'Coocoo Crystal',
-    location: '',
-    category: 'coocoo',
-    price: '$220 - $450',
-    image: 'https://readdy.ai/api/search-image?query=Premium%20clear%20crystalline%20powder%20substance%20in%20glass%20vial%20on%20clean%20pure%20white%20background%2C%20professional%20studio%20product%20photography%20with%20soft%20diffused%20lighting%2C%20elegant%20minimal%20presentation%2C%20white%20seamless%20backdrop%2C%20high-end%20luxury%20product%20aesthetic%2C%20sharp%20focus%20showing%20crystalline%20sparkle%20and%20clarity%2C%20commercial%20product%20shot%2C%20clean%20bright%20studio%20setting%2C%20premium%20crystal%20product&width=600&height=600&seq=dxb-white-coocoo-crystal-v1&orientation=squarish',
-    description: 'Premium crystal form offering exceptional clarity and potency. Each batch is carefully processed to achieve the perfect crystalline structure that delivers a clean, powerful experience. The sparkling appearance reflects the uncompromising quality standards maintained throughout production.',
-    effects: 'Intense, clean effects with rapid onset. The crystalline form provides a smooth, powerful experience characterized by heightened alertness, enhanced mood, and a profound sense of well-being. Effects are immediate and can last 45-90 minutes.',
-    usage: 'For experienced users who appreciate quality. Handle responsibly and start with minimal amounts. The high purity demands respect and caution. Store in an airtight container in a cool, dark place to preserve crystalline integrity.',
-    quality: 'Carefully processed to achieve optimal crystalline structure. Each batch undergoes multiple purification stages. Inspected for clarity, consistency, and purity. A premium product for those who demand the very best.',
-  },
-  {
-    id: 'coocoo-powder',
-    name: '(OO(OO P0wder',
-    displayName: 'Coocoo Powder',
-    location: '',
-    category: 'coocoo',
-    price: '$180 - $350',
-    image: 'https://readdy.ai/api/search-image?query=Premium%20fine%20white%20powder%20substance%20in%20clear%20container%20on%20clean%20pure%20white%20background%2C%20professional%20studio%20product%20photography%20with%20soft%20diffused%20lighting%2C%20elegant%20minimal%20presentation%2C%20white%20seamless%20backdrop%2C%20high-end%20luxury%20product%20aesthetic%2C%20sharp%20focus%20showing%20fine%20powder%20texture%20and%20consistency%2C%20commercial%20product%20shot%2C%20clean%20bright%20studio%20setting%2C%20premium%20quality%20powder&width=600&height=600&seq=dxb-white-coocoo-powder-v1&orientation=squarish',
-    description: 'Premium quality powder with an exceptionally fine, consistent texture. Processed to exacting standards to ensure a smooth, uniform product that delivers reliable results every time. The perfect balance of quality and value in its category.',
-    effects: 'Smooth, consistent experience with reliable effects. The fine texture ensures even distribution and predictable onset. Delivers the characteristic euphoria, energy boost, and enhanced confidence that users expect from premium quality.',
-    usage: 'Handle with appropriate care and respect. The fine powder consistency requires careful measurement. Start small and assess tolerance. Store in a cool, dry place in an airtight container away from moisture and light.',
-    quality: 'Processed through multiple refinement stages to achieve the ideal texture and consistency. Each batch is tested for purity and uniformity. A reliable, consistent product that maintains quality standards batch after batch.',
-  },
 ];
 
 export function getProductById(id: string): Product | undefined {
@@ -419,7 +237,7 @@ export function getAllProductIds(): string[] {
 }
 
 export function getBestSellers(): Product[] {
-  const ids = ['hybrid', 'sativa', 'mahuu-meds-2g', 'hash'];
+  const ids = ['hybrid', 'sativa', 'mahuu-meds-2g', 'charas'];
   return ids.map((id) => products.find((p) => p.id === id)).filter(Boolean) as Product[];
 }
 
@@ -428,9 +246,7 @@ export function getShopProducts(): Product[] {
     (p) => p.category === 'Hash' ||
     p.category === 'Weed' ||
     p.category === 'Vape' ||
-    p.category === 'Medical' ||
-    p.category === 'Pharma' ||
-    p.category === 'coocoo'
+    p.category === 'Medical'
   );
 }
 
@@ -453,8 +269,6 @@ export const categories = [
   { label: 'Weed', value: 'Weed' },
   { label: 'Vape', value: 'Vape' },
   { label: 'Medical', value: 'Medical' },
-  { label: 'Pharma', value: 'Pharma' },
-  { label: 'Coocoo', value: 'coocoo' },
 ];
 
 export default products;
